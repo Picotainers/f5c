@@ -1,6 +1,7 @@
 name: Build and Publish f5c
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - main
